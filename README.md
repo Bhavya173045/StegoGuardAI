@@ -60,4 +60,4 @@ placeholder.
 - `stego-detector/requirements.txt` — dependency list for a repeatable setup.
 - `StegoGuardAI_wired/.env` — tells the frontend where the backend lives.
 
-No other files in either project were modified.
+
