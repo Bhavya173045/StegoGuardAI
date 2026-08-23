@@ -1,0 +1,8 @@
+torch
+numpy
+scipy
+streamlit
+plotly
+fastapi
+uvicorn
+python-multipart
