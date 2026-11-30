@@ -354,6 +354,4 @@ The application is deployed using separate hosting services for the frontend and
 
 The frontend communicates with the deployed backend through API requests. The backend performs the analysis and returns results for display in the dashboard.
 
----
 
-gh model inspection, statistical analysis, and backdoor detection.*
